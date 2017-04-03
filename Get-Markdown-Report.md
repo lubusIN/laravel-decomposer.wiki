@@ -1,1 +1,3 @@
-## Get Decomposer report as Markdown
+- After completing all the steps from the [installation guide](https://github.com/lubusIN/laravel-decomposer#installation) when you go the configured route you will see the `Get System Report` button at the top.
+- Click that button, the markdown report will be than visible to you.
+- You can copy the markdown report by the `Copy Report` button and use it for troubleshooting purposes in the GitHub issue boxes & other places wherever markdown can be used.
