@@ -1,6 +1,6 @@
 ## Index
 
-- [Installation]()
+- [Installation](https://github.com/lubusIN/laravel-decomposer#installation)
 - [Add your own extra stats for your package or app](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats)
 - [Get Decomposer report as markdown](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Markdown-Report)
 - [Get Decomposer report as an array](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-an-array)
