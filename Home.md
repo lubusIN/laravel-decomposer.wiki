@@ -1,13 +1,14 @@
 ## Index
 
-- (Installation)[]
-- (Get Decomposer report as markdown)[]
-- (Get Decomposer report as an array)[]
-- (Get Decomposer report as JSON)[]
+- [Installation]()
+- [Add your own extra stats for your package or app](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats)
+- [Get Decomposer report as markdown](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Markdown-Report)
+- [Get Decomposer report as an array](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-an-array)
+- [Get Decomposer report as JSON](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-JSON)
 
 ## Why Decomposer
 
-- The quick answer is in the (readme)[https://github.com/lubusIN/laravel-decomposer#features] & the actual scenario why Decomposer came into existence is blogged (here)[http://www.lubus.in/blog/laravel-package-to-get-list-of-installed-packages-and-dependencies-441]
+- The quick answer is in the [readme](https://github.com/lubusIN/laravel-decomposer#features) & the actual scenario why Decomposer came into existence is blogged [here](http://www.lubus.in/blog/laravel-package-to-get-list-of-installed-packages-and-dependencies-441)
 
 ## Contribution & Updates
 
