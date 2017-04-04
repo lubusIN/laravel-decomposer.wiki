@@ -12,7 +12,7 @@
 
 ## Contribution & Updates
 
-* Thank you for considering contributing to the Laravel Mojo. You can read the contribution guidelines [here](https://github.com/lubusIN/laravel-decomposer/blob/master/contributing.md)
+* Thank you for considering contributing to the Laravel Decomposer. You can read the contribution guidelines [here](https://github.com/lubusIN/laravel-decomposer/blob/master/contributing.md)
 
 * If you need some help regarding this package or have a suggestion, advice, or a feature request, feel free to [Create an issue](https://github.com/lubusIN/laravel-decomposer/issues) with the appropriate labels.
 
