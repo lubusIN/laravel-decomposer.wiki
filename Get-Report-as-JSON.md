@@ -14,4 +14,10 @@ $DecomposerStats = Decomposer::getReportJson();
 
 - It returns the report as JSON
 
+### Example Output
+
+![dcjsonop](https://cloud.githubusercontent.com/assets/11228182/24754430/0f22bd32-1af4-11e7-906d-c88f0acbf993.png)
+
+***
+
 > Next: [Get Report as an Array](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-an-array)
