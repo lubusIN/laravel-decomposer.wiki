@@ -4,7 +4,7 @@ You can now add your app & package specific custom extra stats to the decomposer
 
 - [Adding extra stats for in Laravel Package](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats#adding-extra-stats-in-your-package-devs)
 
-### Adding extra checks in your Laravel app
+### Adding extra stats in your Laravel app
 
 - Add the following in your **`app/providers/AppServiceProvider's boot() method`** after completing Decomposer's [installation process](https://github.com/lubusIN/laravel-decomposer#installation)
 
@@ -24,8 +24,8 @@ public function boot()
         'Some version' => 'v 2.3',
     ];
 
-    Decomposer::addLaravelStats($myArray); // Add to the already existing 'Laravel Env'
-    Decomposer::addServerStats($myArray); // Add to the already existing 'Server Env'
+    Decomposer::addLaravelStats($myArray); // Add to the already existing 'Laravel Env' block
+    Decomposer::addServerStats($myArray); // Add to the already existing 'Server Env' block
     Decomposer::addExtraStats($myArray); // A new block 'Extra Info' will be added containing it
 }
 ```
@@ -33,7 +33,7 @@ public function boot()
 - All the 3 methods accept an associative array that will be added to the report, markdown, array & JSON everywhere.
 - You may want to form an associative array with the respective logic applied for the respective checks you want to add first somewhere and then just pass it to any 1 of the method as shown, rather than creating it on run time dynamically. 
 
-### Adding extra checks in your Laravel Package
+### Adding extra stats in your Laravel Package
 
 If you are a Laravel package developer and want to add extra stats specifically for your package, for example your package needs a certain extension enabled or check the minimum PHP requirement is meant you can define and append those stats in the Decomposer report so that any user reporting any issue can give you the markdown in the issue section cutting down the extra time it takes in troubleshooting. The steps are as follows:
 
@@ -55,8 +55,8 @@ public function boot()
         'Some version' => 'v 2.3',
     ];
 
-    Decomposer::addLaravelStats($myArray); // Add to the already existing 'Laravel Env'
-    Decomposer::addServerStats($myArray); // Add to the already existing 'Server Env'
+    Decomposer::addLaravelStats($myArray); // Add to the already existing 'Laravel Env' block
+    Decomposer::addServerStats($myArray); // Add to the already existing 'Server Env' block
     Decomposer::addExtraStats($myArray); // A new block 'Extra Info' will be added containing it
 }
 ```
