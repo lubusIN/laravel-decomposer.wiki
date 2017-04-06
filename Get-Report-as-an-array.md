@@ -14,4 +14,10 @@ $DecomposerStats = Decomposer::getReportArray();
 
 - It returns a multi-dimensional associative array with 4 keys: Server Environment, Laravel Environment & Installed Packages & Extra stats(If you or a package in your app have added any) having the respective details as an associative array.
 
+### Example output
+
+![dcarrayop](https://cloud.githubusercontent.com/assets/11228182/24754371/d034d34e-1af3-11e7-9a30-b9e8c32cb26b.png)
+
+***
+
 > Next: [Get Report as JSON](https://github.com/lubusIN/laravel-decomposer/wiki/Get-Report-as-JSON)
