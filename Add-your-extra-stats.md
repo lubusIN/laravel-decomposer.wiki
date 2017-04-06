@@ -2,7 +2,7 @@ You can now add your app & package specific custom extra stats to the decomposer
 
 - [Adding extra stats in your Laravel app](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats#adding-extra-stats-in-your-laravel-app)
 
-- [Adding extra stats for in Laravel Package](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats#adding-extra-stats-in-your-package-devs)
+- [Adding extra stats in your Laravel Package](https://github.com/lubusIN/laravel-decomposer/wiki/Add-your-extra-stats#adding-extra-stats-in-your-laravel-package)
 
 ### Adding extra stats in your Laravel app
 
